@@ -1,0 +1,14 @@
+C:\Users\ADMIN\source\repos\CSharpRefresher\GeneralRefresher\bin\Debug\net8.0\GeneralRefresher.exe
+C:\Users\ADMIN\source\repos\CSharpRefresher\GeneralRefresher\bin\Debug\net8.0\GeneralRefresher.deps.json
+C:\Users\ADMIN\source\repos\CSharpRefresher\GeneralRefresher\bin\Debug\net8.0\GeneralRefresher.runtimeconfig.json
+C:\Users\ADMIN\source\repos\CSharpRefresher\GeneralRefresher\bin\Debug\net8.0\GeneralRefresher.dll
+C:\Users\ADMIN\source\repos\CSharpRefresher\GeneralRefresher\bin\Debug\net8.0\GeneralRefresher.pdb
+C:\Users\ADMIN\source\repos\CSharpRefresher\GeneralRefresher\obj\Debug\net8.0\GeneralRefresher.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\source\repos\CSharpRefresher\GeneralRefresher\obj\Debug\net8.0\GeneralRefresher.AssemblyInfoInputs.cache
+C:\Users\ADMIN\source\repos\CSharpRefresher\GeneralRefresher\obj\Debug\net8.0\GeneralRefresher.AssemblyInfo.cs
+C:\Users\ADMIN\source\repos\CSharpRefresher\GeneralRefresher\obj\Debug\net8.0\GeneralRefresher.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\source\repos\CSharpRefresher\GeneralRefresher\obj\Debug\net8.0\GeneralRefresher.dll
+C:\Users\ADMIN\source\repos\CSharpRefresher\GeneralRefresher\obj\Debug\net8.0\refint\GeneralRefresher.dll
+C:\Users\ADMIN\source\repos\CSharpRefresher\GeneralRefresher\obj\Debug\net8.0\GeneralRefresher.pdb
+C:\Users\ADMIN\source\repos\CSharpRefresher\GeneralRefresher\obj\Debug\net8.0\GeneralRefresher.genruntimeconfig.cache
+C:\Users\ADMIN\source\repos\CSharpRefresher\GeneralRefresher\obj\Debug\net8.0\ref\GeneralRefresher.dll

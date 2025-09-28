@@ -1,0 +1,14 @@
+C:\Users\ADMIN\source\repos\CSharpRefresher\AsynchronousDemo\bin\Debug\net8.0\AsynchronousDemo.exe
+C:\Users\ADMIN\source\repos\CSharpRefresher\AsynchronousDemo\bin\Debug\net8.0\AsynchronousDemo.deps.json
+C:\Users\ADMIN\source\repos\CSharpRefresher\AsynchronousDemo\bin\Debug\net8.0\AsynchronousDemo.runtimeconfig.json
+C:\Users\ADMIN\source\repos\CSharpRefresher\AsynchronousDemo\bin\Debug\net8.0\AsynchronousDemo.dll
+C:\Users\ADMIN\source\repos\CSharpRefresher\AsynchronousDemo\bin\Debug\net8.0\AsynchronousDemo.pdb
+C:\Users\ADMIN\source\repos\CSharpRefresher\AsynchronousDemo\obj\Debug\net8.0\AsynchronousDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\source\repos\CSharpRefresher\AsynchronousDemo\obj\Debug\net8.0\AsynchronousDemo.AssemblyInfoInputs.cache
+C:\Users\ADMIN\source\repos\CSharpRefresher\AsynchronousDemo\obj\Debug\net8.0\AsynchronousDemo.AssemblyInfo.cs
+C:\Users\ADMIN\source\repos\CSharpRefresher\AsynchronousDemo\obj\Debug\net8.0\AsynchronousDemo.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\source\repos\CSharpRefresher\AsynchronousDemo\obj\Debug\net8.0\AsynchronousDemo.dll
+C:\Users\ADMIN\source\repos\CSharpRefresher\AsynchronousDemo\obj\Debug\net8.0\refint\AsynchronousDemo.dll
+C:\Users\ADMIN\source\repos\CSharpRefresher\AsynchronousDemo\obj\Debug\net8.0\AsynchronousDemo.pdb
+C:\Users\ADMIN\source\repos\CSharpRefresher\AsynchronousDemo\obj\Debug\net8.0\AsynchronousDemo.genruntimeconfig.cache
+C:\Users\ADMIN\source\repos\CSharpRefresher\AsynchronousDemo\obj\Debug\net8.0\ref\AsynchronousDemo.dll
